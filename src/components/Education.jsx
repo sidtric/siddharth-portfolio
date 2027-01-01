@@ -1,0 +1,3 @@
+import { GraduationCap } from './Icon.jsx'
+import { profile } from '../data/portfolio.js'
+export default function Education() { return <section className="section-shell education-section" id="education"><div className="education-label"><p className="eyebrow">ACADEMIC BACKGROUND</p><h2>Education<span className="accent">.</span></h2></div><article className="education-card"><div className="education-icon"><GraduationCap size={22} /></div><div><span className="education-kicker">DEGREE</span><h3>{profile.education}</h3><p>Computer Science Engineering</p></div><span className="education-location">India</span></article></section> }
