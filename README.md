@@ -16,4 +16,4 @@ npm run build
 npm run preview
 ```
 
-The project includes `vercel.json` for SPA routing. Before publishing, add verified contact/profile URLs and a resume file. Update those in `src/data/portfolio.js` and place a resume under `public/`.
+Before publishing, update verified contact/profile URLs in `src/data/portfolio.js` as needed. The resume download is served from `public/resume.pdf`.

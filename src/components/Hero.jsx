@@ -18,7 +18,7 @@ export default function Hero() {
         <a className="button button-primary" href="#projects">View Projects <ArrowUpRight size={16} /></a>
         <a
   className="button button-outline"
-  href="src/data/siddharthfuloria_resume .pdf"
+  href="/resume.pdf"
   download="Siddharth_Fuloria_Resume.pdf"
 >
   Download Resume
